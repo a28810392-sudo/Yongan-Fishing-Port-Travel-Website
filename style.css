@@ -1,0 +1,169 @@
+
+body {
+    margin: 0;
+}
+
+
+header {
+    background-color: #073375b0;
+    color: white;
+    padding: 40px 30px 15px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 25px;
+}
+
+/* 中文標題與英文副標題 */
+.header-title {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 42px;
+    margin: 0;
+}
+
+header p {
+    font-size: 14px;
+    margin-top: 10px;
+    margin-bottom: 0;
+}
+
+/* 右下角導覽列 */
+nav {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+nav a:hover {
+    color: #BCE9F5;
+}
+
+
+.intro {
+    background-color: white;
+    padding: 70px 20px;
+    text-align: center;
+}
+
+.intro h2 {
+    color: #073375b0;
+    font-size: 30px;
+    margin-bottom: 30px;
+}
+
+.intro p {
+    color: #475569;
+    font-size: 17px;
+    line-height: 2;
+    max-width: 850px;
+    margin: 0 auto 20px;
+}
+
+/* 景點介紹區塊 */
+.spots {
+    background-color: #07337512;
+    padding: 70px 8%;
+    text-align: center;
+}
+
+.spots h2 {
+    color: #073375b0;
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.spots-subtitle {
+    color: #64748B;
+    margin-bottom: 40px;
+}
+
+/* Grid 多欄排版 */
+.spots-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+/* 景點卡片 */
+.spot-card {
+    background-color: white;
+    border-radius: 12px;
+    overflow: hidden;
+    text-align: left;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* 景點圖片 */
+.spot-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+/* 卡片文字 */
+.card-content {
+    padding: 20px;
+}
+
+.card-content h3 {
+    color: #073375b0;
+    font-size: 21px;
+    margin-top: 0;
+}
+
+.card-content p {
+    color: #64748B;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+/* 了解更多連結 */
+.card-content a {
+    color: #073375b0;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.card-content a:hover {
+    color: #3CA6C4;
+}
+
+/* 手機版 RWD */
+@media (max-width: 768px) {
+
+    /* 景點卡片：三欄變一欄 */
+    .spots-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* 導覽列：水平變垂直 */
+    nav {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+
+    /* 手機版標題縮小 */
+    header h1 {
+        font-size: 30px;
+    }
+
+    .intro h2,
+    .spots h2 {
+        font-size: 24px;
+    }
+}
