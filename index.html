@@ -1,15 +1,15 @@
-<!DOCTYPE html>
+ <!DOCTYPE html>
 <html lang="zh-Hant">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Student Dashboard</title>
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>桃園永安｜旅遊景點介紹</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-    
-    <header>
+
+    <header id="home">
         <div class="header-title">
             <h1>桃園永安</h1>
             <p>TAOYUAN · YONG'AN</p>
@@ -17,14 +17,27 @@
 
         <nav>
             <a href="#home">首頁</a>
-            <a href="#spots">景點介紹</a>
             <a href="#about">關於永安</a>
+            <a href="#spots">景點介紹</a>
+            <a href="#food">在地美食</a>
+            <a href="#traffic">交通資訊</a>
         </nav>
     </header>
 
     <main>
+
+        <section class="hero">
+            <div class="hero-content">
+                <p>DISCOVER YONG'AN</p>
+                <h2>跟著海風，探索永安</h2>
+                <p>走進漁港、海岸與海客文化交織的濱海小鎮</p>
+                <a href="#spots" class="btn">探索景點</a>
+            </div>
+        </section>
+
         <section id="about" class="intro">
-            <h2>新屋永安｜跟海風一起，走進海客的日常</h2>
+            <h2>關於永安</h2>
+            <p class="subtitle">ABOUT YONG'AN</p>
 
             <p>
                 位於桃園市新屋區的永安，融合了獨特的海洋客家文化與自然海岸景觀，
@@ -32,17 +45,14 @@
             </p>
 
             <p>
-                當地社區長年致力於保存與推廣「牽罟」、「石滬」、「吹海螺」等傳統海洋文化，
-                並透過文化節慶、音樂會及體驗活動，讓更多人認識世代與海共生的「海客」族群，
-                也為這座濱海聚落注入新的活力。
+                當地社區長年致力於保存與推廣牽罟、石滬、吹海螺等傳統海洋文化，
+                讓更多人認識世代與海共生的海客族群。
             </p>
         </section>
-                
+
         <section id="spots" class="spots">
             <h2>探索永安｜五大推薦景點</h2>
-            <p class="spots-subtitle">
-                從漁港風光到在地美食，感受永安的不同魅力
-            </p>
+            <p class="subtitle">POPULAR ATTRACTIONS</p>
 
             <div class="spots-grid">
 
@@ -94,4 +104,187 @@
             </div>
         </section>
 
+        <section class="details">
+            <h2>景點詳細介紹</h2>
+            <p class="subtitle">EXPLORE MORE</p>
+
+            <article id="port" class="detail-item">
+                <img src="images/fishing-port.jpg" alt="永安漁港">
+
+                <div class="detail-content">
+                    <h3>01｜永安漁港</h3>
+
+                    <p>
+                        永安漁港是桃園新屋的代表性景點，
+                        結合漁業、觀光與海岸景觀。
+                        遊客可以欣賞漁船、逛漁市場，
+                        並品嚐各式新鮮海產。
+                    </p>
+
+                    <p><strong>推薦活動：</strong>漁港散步、欣賞夕陽、品嚐海鮮。</p>
+
+                    <a class="map-btn"
+                       href="https://www.google.com/maps/search/?api=1&query=永安漁港"
+                       target="_blank" rel="noopener noreferrer">
+                        查看地圖
+                    </a>
+                </div>
+            </article>
+
+            <article id="conch" class="detail-item">
+                <img src="images/conch.jpg" alt="永安海螺文化體驗園區">
+
+                <div class="detail-content">
+                    <h3>02｜永安海螺文化體驗園區</h3>
+
+                    <p>
+                        以海螺造型為特色的文化園區，
+                        透過建築與展覽呈現海洋客家文化，
+                        讓遊客認識在地漁業及傳統生活方式。
+                    </p>
+
+                    <p><strong>推薦活動：</strong>文化參觀、建築攝影。</p>
+
+                    <a class="map-btn"
+                       href="https://www.google.com/maps/search/?api=1&query=永安海螺文化體驗園區"
+                       target="_blank" rel="noopener noreferrer">
+                        查看地圖
+                    </a>
+                </div>
+            </article>
+
+            <article id="green" class="detail-item">
+                <img src="images/green-corridor.jpg" alt="綠色走廊">
+
+                <div class="detail-content">
+                    <h3>03｜新屋綠色走廊</h3>
+
+                    <p>
+                        沿著海岸延伸的自行車道，
+                        擁有自然綠蔭與濱海景觀，
+                        適合騎乘自行車、散步及親近自然。
+                    </p>
+
+                    <p><strong>推薦活動：</strong>自行車、戶外散步、自然攝影。</p>
+
+                    <a class="map-btn"
+                       href="https://www.google.com/maps/search/?api=1&query=新屋綠色走廊"
+                       target="_blank" rel="noopener noreferrer">
+                        查看地圖
+                    </a>
+                </div>
+            </article>
+
+            <article id="karting" class="detail-item">
+                <img src="images/karting.jpg" alt="永安卡丁賽車場">
+
+                <div class="detail-content">
+                    <h3>04｜永安卡丁賽車場</h3>
+
+                    <p>
+                        提供卡丁車駕駛體驗，
+                        適合喜歡速度感與戶外活動的遊客，
+                        為濱海旅遊增添不同的樂趣。
+                    </p>
+
+                    <p><strong>推薦活動：</strong>卡丁車體驗、朋友聚會。</p>
+
+                    <a class="map-btn"
+                       href="https://www.google.com/maps/search/?api=1&query=永安卡丁賽車場"
+                       target="_blank" rel="noopener noreferrer">
+                        查看地圖
+                    </a>
+                </div>
+            </article>
+
+            <article id="seafood" class="detail-item">
+                <img src="images/seafood.jpg" alt="海晏漁村料理">
+
+                <div class="detail-content">
+                    <h3>05｜海晏漁村料理</h3>
+
+                    <p>
+                        以海鮮料理為主題，
+                        讓遊客在欣賞海岸風光之餘，
+                        也能體驗永安在地的飲食文化。
+                    </p>
+
+                    <p><strong>推薦活動：</strong>海鮮料理、家庭聚餐。</p>
+
+                    <a class="map-btn"
+                       href="https://www.google.com/maps/search/?api=1&query=海晏漁村料理"
+                       target="_blank" rel="noopener noreferrer">
+                        查看地圖
+                    </a>
+                </div>
+            </article>
+
+        </section>
+
+        <section id="food" class="food">
+            <h2>在地特色美食</h2>
+            <p class="subtitle">LOCAL FOOD</p>
+
+            <div class="food-grid">
+
+                <article class="food-card">
+                    <h3>新鮮海產</h3>
+                    <p>各式魚類、蝦蟹及貝類料理，感受漁港特色。</p>
+                </article>
+
+                <article class="food-card">
+                    <h3>漁港小吃</h3>
+                    <p>炸海鮮、魚丸及各式漁市場特色小吃。</p>
+                </article>
+
+                <article class="food-card">
+                    <h3>客家料理</h3>
+                    <p>透過傳統客家料理認識新屋在地飲食文化。</p>
+                </article>
+
+            </div>
+        </section>
+
+        <section id="traffic" class="traffic">
+            <h2>交通資訊</h2>
+            <p class="subtitle">TRANSPORTATION</p>
+
+            <div class="traffic-grid">
+
+                <article class="traffic-card">
+                    <h3>自行開車</h3>
+                    <p>導航至桃園市新屋區永安漁港，依照道路指標前往。</p>
+                </article>
+
+                <article class="traffic-card">
+                    <h3>大眾運輸</h3>
+                    <p>可由桃園或中壢轉乘前往新屋方向的公車，出發前請確認最新班次。</p>
+                </article>
+
+                <article class="traffic-card">
+                    <h3>自行車</h3>
+                    <p>抵達永安後，可沿著濱海自行車道探索周邊景點。</p>
+                </article>
+
+            </div>
+
+            <a class="btn"
+               href="https://www.google.com/maps/dir/?api=1&destination=永安漁港"
+               target="_blank" rel="noopener noreferrer">
+                Google Maps 路線規劃
+            </a>
+        </section>
+
     </main>
+
+    <footer>
+        <h3>桃園永安</h3>
+        <p>TAOYUAN · YONG'AN</p>
+        <p>旅遊景點介紹網站｜前端網頁設計專題</p>
+        <p>© 2026 YONG'AN TRAVEL</p>
+    </footer>
+
+    <a href="#home" class="back-top" aria-label="返回頂端">↑</a>
+
+</body>
+</html>
